@@ -421,6 +421,7 @@
   function boot() {
     Visuals.init();
     bindEvents();
+    if (typeof Download !== 'undefined') Download.init();
     updateClock(); setInterval(updateClock, 1000);
     updateHudStats(); setInterval(updateHudStats, 30000);
     renderTimers();

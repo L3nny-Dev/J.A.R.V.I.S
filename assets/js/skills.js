@@ -302,6 +302,7 @@ const Skills = (() => {
 • "Set a timer for 5 minutes" — timers & reminders
 • "Tell me a joke" / "Give me a fact" / "Tech news"
 • "Open youtube" / "Search google for jetpacks"
+• "Download" — save a standalone copy or the full source
 • "System status" — battery, memory, uplink
 • Ask me anything else — I'll use my free AI brain.`;
   }

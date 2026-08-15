@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css" id="jarvis-style">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" id="jarvis-favicon">
 </head>
 <body>
 
@@ -25,6 +25,13 @@
       <div class="hud-sub">Just A Rather Very Intelligent System</div>
     </div>
     <div class="hud-meta">
+      <button id="btn-download" class="hud-btn" title="Download J.A.R.V.I.S">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v12"></path>
+          <path d="M7 11l5 5 5-5"></path>
+          <path d="M4 20h16"></path>
+        </svg>
+      </button>
       <div class="hud-clock"><span id="hud-time">--:--:--</span><span class="ampm" id="hud-ampm"></span></div>
       <div class="hud-date" id="hud-date">—</div>
       <div class="hud-net" id="hud-net" title="Network status">NET ●</div>
@@ -145,6 +152,24 @@
     </div>
   </div>
 
+  <!-- ======== DOWNLOAD MENU ======== -->
+  <div id="download-menu" class="hidden">
+    <div class="dl-head">DOWNLOAD</div>
+    <button class="dl-item" id="dl-standalone">
+      <span class="dl-ico">💾</span>
+      <span><b>Standalone app</b><i>single HTML file — double-click to run anywhere</i></span>
+    </button>
+    <button class="dl-item" id="dl-zip">
+      <span class="dl-ico">🗜️</span>
+      <span><b>Full source code</b><i>everything in one .zip — host it or hack it</i></span>
+    </button>
+    <a class="dl-item" id="dl-open" href="J.A.R.V.I.S.html" target="_blank" rel="noopener">
+      <span class="dl-ico">↗</span>
+      <span><b>Open standalone in new tab</b><i>then press Ctrl+S to save it</i></span>
+    </a>
+    <div class="dl-foot">No install needed, sir. The standalone file works offline for time, timers, math &amp; jokes — weather and the AI brain need internet.</div>
+  </div>
+
   <!-- ======== BOOT OVERLAY ======== -->
   <div id="boot">
     <div id="boot-log"></div>
@@ -157,6 +182,7 @@
 <script src="assets/js/speech.js"></script>
 <script src="assets/js/skills.js"></script>
 <script src="assets/js/engine.js"></script>
+<script src="assets/js/download.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

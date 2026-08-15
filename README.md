@@ -24,6 +24,21 @@ A **100% free, voice-controlled personal AI assistant** for your browser, inspir
 | 🧠 **Free AI brain** | Open-ended questions answered by a free keyless LLM (Pollinations) with a J.A.R.V.I.S persona |
 | ✨ **Cool visuals** | Animated arc reactor, starfield, HUD panels, boot sequence, typewriter console |
 
+## ⬇️ Download
+
+**Easiest:** open the app and click the **Download button** (top-right of the HUD) — or just say/type *"download"*:
+
+- **💾 Standalone app** — a single `J.A.R.V.I.S.html` file. Save it anywhere, double-click it, and J.A.R.V.I.S runs. No server, no install. Works fully offline for time, timers, math, jokes & easter eggs (weather/AI need internet).
+- **🗜️ Full source code** — the whole project in one `.zip`, ready to host or edit.
+
+You can also grab the prebuilt standalone directly from this repo: [`J.A.R.V.I.S.html`](J.A.R.V.I.S.html) (open it → Download raw file).
+
+**After editing the source**, regenerate the standalone file:
+```bash
+python3 tools/build.py
+```
+(The in-app Download button always assembles a fresh build on the fly, so the committed file is just a convenience copy.)
+
 ## 🚀 How to run
 
 No install, no dependencies. Two options:
@@ -73,12 +88,15 @@ Open the gear icon to change the voice (Brian vs. your system's British voices),
 
 ```
 index.html            — the HUD shell
+J.A.R.V.I.S.html      — standalone single-file build (generated)
 assets/css/style.css  — holographic theme
 assets/js/visuals.js  — starfield, arc reactor, waveform, sounds, boot sequence
 assets/js/speech.js   — voice out (Brian/browser TTS) + voice in (Web Speech API)
 assets/js/skills.js   — every built-in ability (weather, wiki, timers, …)
 assets/js/engine.js   — intent routing + free LLM fallback
+assets/js/download.js — download center (standalone build + source ZIP)
 assets/js/app.js      — state machine, transcript, settings, wake word
+tools/build.py        — builds J.A.R.V.I.S.html from the source
 ```
 
 *J.A.R.V.I.S and Iron Man are trademarks of Marvel. This is a non-commercial fan project for personal use.*

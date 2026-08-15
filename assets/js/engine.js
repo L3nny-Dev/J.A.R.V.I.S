@@ -107,6 +107,12 @@ const Engine = (() => {
       return { reply: Skills.help(), speak: true };
     }
 
+    /* --- download --- */
+    if (/^(download|how (do|can) i (download|save|install)|download (the|this) app|save (you|this)|backup)/.test(t)) {
+      try { if (typeof Download !== 'undefined') Download.openMenu(); } catch (e) {}
+      return { reply: 'The download menu is open, sir. You can take a standalone copy of me anywhere you like — or grab the full source code.', speak: true };
+    }
+
     /* --- time / date --- */
     if (/(what( i?s|'s)? the time|what time is it|current time|tell me the time|time now)/.test(t)) {
       return { reply: Skills.tellTime(), speak: true };
